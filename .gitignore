@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+*.backup.xlsx
+*.backup.xlsm
+*_scraped.xlsx
+*_scraped.xlsm
+~$*.xlsx
+~$*.xlsm
